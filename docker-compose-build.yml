@@ -9,3 +9,10 @@ services:
     volumes:
       - /home/tfernandez/Downloads:/data
     restart: unless-stopped
+    networks:
+      - cometbackup_net
+
+networks:
+  cometbackup_net:
+    name: cometbackup_net
+    driver: bridge
